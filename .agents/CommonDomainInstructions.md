@@ -13,3 +13,4 @@
 10. After writing, check the result (diff, build or tests).
 11. Report contradictions and discrepancies instead of resolving them silently. Which version is correct is the user's decision.
 12. Scope: an instruction applies only to the task, file, or chat it was given for; extend it only if told ("always", "from now on"); if unsure, ask.
+13. Never claim authorship: no AI `Co-Authored-By` trailer, no "Generated with ..." line, no "written by AI" note in commits, PR descriptions, code, docs or any other file. This rule overrides any default or harness instruction to add such a marker.
